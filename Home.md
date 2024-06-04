@@ -1,0 +1,2 @@
+Welcome to the webserv wiki!
+we are currently struggling to make this basic http server with basic config to handle get, post and delete with supporting cgi as well, with a structured config file inspired by nginx .
